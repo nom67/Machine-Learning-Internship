@@ -1,0 +1,2 @@
+Variable,Old_Type,New_Type,Invalid_Dates_Removed,Extracted_Features
+Dt_Customer,Object,Datetime,0,"Customer_Year, Customer_Month, Customer_Day"

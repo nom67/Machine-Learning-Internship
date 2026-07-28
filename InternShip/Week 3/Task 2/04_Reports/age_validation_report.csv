@@ -1,0 +1,5 @@
+Validation,Number_of_Records,Handling
+Future Birth Years,0,Removed
+Age Below 18,0,Removed
+Age Above 100,3,Removed
+Total Removed,3,Invalid records excluded

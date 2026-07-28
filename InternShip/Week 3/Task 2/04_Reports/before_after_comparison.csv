@@ -1,0 +1,9 @@
+Metric,Before Cleaning,After Cleaning
+Rows,2240,2237
+Missing Values,24,0
+Exact Duplicate Records,0,0
+Duplicate Customer IDs,0,0
+Invalid Data Types,1,0
+Outliers,1120,0
+Date Errors,0,0
+Unrealistic Ages,3,0

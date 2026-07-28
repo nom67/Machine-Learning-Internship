@@ -1,0 +1,8 @@
+Variable,Q1,Q3,IQR,Lower_Limit,Upper_Limit,Number_of_Outliers
+Income,35523.0,68281.0,32758.0,-13614.0,117418.0,8
+MntWines,24.0,504.0,480.0,-696.0,1224.0,35
+MntFruits,1.0,33.0,32.0,-47.0,81.0,226
+MntMeatProducts,16.0,232.0,216.0,-308.0,556.0,174
+MntFishProducts,3.0,50.0,47.0,-67.5,120.5,223
+MntSweetProducts,1.0,33.0,32.0,-47.0,81.0,248
+MntGoldProds,9.0,56.0,47.0,-61.5,126.5,206

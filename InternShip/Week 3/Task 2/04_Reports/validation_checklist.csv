@@ -1,0 +1,9 @@
+Validation Check,Status,Details
+Missing Values,✔ Pass,0 missing values remain
+Duplicate Records,✔ Pass,0 duplicate rows remain
+Duplicate Customer IDs,✔ Pass,0 duplicate IDs remain
+Data Types,✔ Pass,Important columns have appropriate data types
+Dates,✔ Pass,0 invalid dates remain
+Categories,✔ Pass,Spaces and category labels were standardized
+Customer Ages,✔ Pass,0 unrealistic ages remain
+Outliers,✔ Handled,Extreme values were capped using IQR limits

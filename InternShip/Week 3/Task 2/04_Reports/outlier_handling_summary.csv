@@ -1,0 +1,8 @@
+Variable,Method,Lower_Cap,Upper_Cap,Values_Capped,Reason
+Income,IQR Capping,-13614.0,117418.0,8,Reduce extreme influence while retaining customer records
+MntWines,IQR Capping,0.0,1224.0,35,Reduce extreme influence while retaining customer records
+MntFruits,IQR Capping,0.0,81.0,226,Reduce extreme influence while retaining customer records
+MntMeatProducts,IQR Capping,0.0,556.0,174,Reduce extreme influence while retaining customer records
+MntFishProducts,IQR Capping,0.0,120.5,223,Reduce extreme influence while retaining customer records
+MntSweetProducts,IQR Capping,0.0,81.0,248,Reduce extreme influence while retaining customer records
+MntGoldProds,IQR Capping,0.0,126.5,206,Reduce extreme influence while retaining customer records
