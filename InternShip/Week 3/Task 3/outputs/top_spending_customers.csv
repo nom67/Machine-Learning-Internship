@@ -1,0 +1,11 @@
+ID,Income,Age,Education,Marital_Status,Total_Children,Total_Spending,Total_Purchases,Recency,Customer_Segment
+4580,75759.0,45,Graduation,Married,0,2098.5,25,46,High-Value
+1763,87679.0,26,Graduation,Together,0,2072.0,28,62,High-Value
+5735,90638.0,23,Master,Single,0,2064.0,17,29,High-Value
+5350,90638.0,23,Master,Single,0,2064.0,17,29,High-Value
+10133,93790.0,44,Graduation,Single,0,2063.0,25,16,Loyal High-Value
+4475,69098.0,65,PhD,Married,0,2049.0,24,82,High-Value
+3403,78952.0,56,PhD,Together,1,2046.5,19,11,Loyal High-Value
+5453,90226.0,58,Master,Married,0,2029.5,23,26,Loyal High-Value
+1173,77632.0,67,Master,Together,0,2005.5,12,73,High-Value
+5386,94384.0,61,Graduation,Together,0,1983.0,18,62,High-Value

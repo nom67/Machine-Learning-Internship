@@ -1,0 +1,9 @@
+Customer_Segment,Customers,Average_Income,Average_Age,Average_Spending,Average_Purchases,Average_Recency,Average_Campaign_Acceptance
+Loyal High-Value,116,74391.04,46.91,1380.14,21.93,15.78,1.21
+High-Value,445,74338.48,46.44,1362.11,19.47,58.42,1.0
+Frequent Buyer,270,64192.35,47.63,781.22,20.91,48.04,0.4
+Regular Customer,219,49388.03,45.55,313.3,9.95,30.61,0.0
+Discount Seeker,486,40862.4,45.32,274.71,10.14,49.19,0.29
+Campaign Responder,123,41648.86,42.24,244.63,7.64,42.3,1.35
+Inactive,312,40736.69,43.28,166.77,6.67,80.7,0.0
+Low-Value,266,31765.18,42.18,35.95,4.06,30.28,0.0

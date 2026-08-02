@@ -1,0 +1,24 @@
+Metric,Value
+Total Customers,2237
+Average Age,45.1
+Average Income,51854.81
+Average Total Spending,568.16
+Highest Revenue Product,Wine
+Highest Product Revenue,675920.0
+Most Popular Purchase Channel,Store
+Purchases in Most Popular Channel,12962
+Best Campaign,Response
+Best Campaign Acceptance Rate (%),14.93
+Weakest Campaign,AcceptedCmp2
+Weakest Campaign Acceptance Rate (%),1.34
+Inactive Customers,861
+Inactive Customer Percentage (%),38.49
+High-Visit Low-Purchase Customers,497
+Complaint Count,20
+Complaint Percentage (%),0.89
+Most Common Customer Segment,Discount Seeker
+Income-Spending Correlation,0.803
+Strongest Positive Spending Correlation,Total_Purchases
+Strongest Positive Correlation Value,0.834
+Strongest Negative Spending Correlation,Total_Children
+Strongest Negative Correlation Value,-0.485
