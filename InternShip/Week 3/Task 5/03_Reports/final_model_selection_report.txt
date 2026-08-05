@@ -1,0 +1,24 @@
+MODULE 6 — CUSTOMER SEGMENTATION SUMMARY
+Dataset: customer_personality_cleaned.csv
+Customers analyzed: 2,237
+Selected features (12): customer_age, income, total_spending, recency, customer_tenure, family_size, total_children, total_purchases, total_campaign_acceptance, num_web_purchases, num_store_purchases, num_catalog_purchases
+Chosen K: 2
+Production model: K-Means with StandardScaler
+K-Means Silhouette: 0.3011
+K-Means Davies–Bouldin: 1.3600
+Mean stability ARI: 0.9984
+
+SEGMENTS:
+- Cluster 0: Low-Engagement Customers (1233 customers)
+- Cluster 1: High-Value Customers (1004 customers)
+
+BUSINESS RECOMMENDATIONS:
+- Reward high-value customers with loyalty benefits and premium recommendations.
+- Re-engage at-risk customers using personalized win-back offers.
+- Target campaign-responsive customers through the channels they use most.
+- Test offers on each segment and measure conversion, retention, and customer value.
+
+LIMITATIONS AND FUTURE WORK:
+- Segment labels are descriptive and should be validated with business stakeholders.
+- Monitor drift and retrain when customer behavior changes.
+- Consider UMAP and additional behavioral features in future analysis.

@@ -1,0 +1,5 @@
+Algorithm,Clusters,Silhouette,Davies_Bouldin,Training_Time_Seconds,Notes
+DBSCAN,2,0.3583196701734422,0.7084598652289773,0.1434424999897601,eps=2.00; min_samples=5; metrics exclude noise
+K-Means,2,0.3010624244589968,1.3600020238974804,0.07943559999694116,Fast; predicts new customers
+Hierarchical,2,0.28572331776639587,1.4343255233554904,0.10117470000113826,Interpretable tree; no direct predict method
+GMM,2,0.2811625423171863,1.3954893527607108,0.25396079999336507,Probabilistic; predicts new customers

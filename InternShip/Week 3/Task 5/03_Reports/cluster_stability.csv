@@ -1,0 +1,9 @@
+Test,ARI
+Random state 1,1.0
+Random state 10,1.0
+Random state 20,1.0
+Random state 50,1.0
+Random state 100,1.0
+Training sample 70%,0.9910744994321856
+Training sample 80%,1.0
+Training sample 90%,0.9964250210900388

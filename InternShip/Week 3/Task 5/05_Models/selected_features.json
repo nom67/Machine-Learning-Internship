@@ -1,0 +1,14 @@
+[
+  "customer_age",
+  "income",
+  "total_spending",
+  "recency",
+  "customer_tenure",
+  "family_size",
+  "total_children",
+  "total_purchases",
+  "total_campaign_acceptance",
+  "num_web_purchases",
+  "num_store_purchases",
+  "num_catalog_purchases"
+]

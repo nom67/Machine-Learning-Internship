@@ -1,0 +1,3 @@
+cluster,segment_name,customer_age,income,total_spending,recency,customer_tenure,family_size,total_children,total_purchases,total_campaign_acceptance,num_web_purchases,num_store_purchases,num_catalog_purchases,customer_count
+0,Low-Engagement Customers,55.36,37512.91,150.94,49.14,13.01,2.94,1.27,6.99,0.18,2.6,3.63,0.76,1233
+1,High-Value Customers,59.23,69467.93,1164.28,49.06,13.18,2.18,0.56,19.37,0.77,5.91,8.46,5.0,1004

@@ -1,0 +1,28 @@
+{
+  "module_code": "ML-M06",
+  "algorithm": "K-Means",
+  "optimal_k": 2,
+  "selection_method": "Manual K when provided; otherwise maximum Silhouette Score over K=2..10",
+  "scaler": "StandardScaler",
+  "selected_features": [
+    "customer_age",
+    "income",
+    "total_spending",
+    "recency",
+    "customer_tenure",
+    "family_size",
+    "total_children",
+    "total_purchases",
+    "total_campaign_acceptance",
+    "num_web_purchases",
+    "num_store_purchases",
+    "num_catalog_purchases"
+  ],
+  "random_state": 42,
+  "n_init": 20,
+  "segment_names": {
+    "0": "Low-Engagement Customers",
+    "1": "High-Value Customers"
+  },
+  "mean_stability_ari": 0.998437440065278
+}

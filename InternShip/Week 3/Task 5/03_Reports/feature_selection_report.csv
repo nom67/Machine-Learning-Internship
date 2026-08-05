@@ -1,0 +1,13 @@
+Feature,Status,Reason
+customer_age,Selected,Meaningful clustering variable
+income,Selected,Meaningful clustering variable
+total_spending,Selected,Meaningful clustering variable
+recency,Selected,Meaningful clustering variable
+customer_tenure,Selected,Meaningful clustering variable
+family_size,Selected,Meaningful clustering variable
+total_children,Selected,Meaningful clustering variable
+total_purchases,Selected,Meaningful clustering variable
+total_campaign_acceptance,Selected,Meaningful clustering variable
+num_web_purchases,Selected,Meaningful clustering variable
+num_store_purchases,Selected,Meaningful clustering variable
+num_catalog_purchases,Selected,Meaningful clustering variable

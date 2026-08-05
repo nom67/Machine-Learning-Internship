@@ -1,0 +1,7 @@
+Check,Result
+Original rows,2237
+Original columns,33
+Missing values before preparation,0
+Duplicate rows removed,0
+Rows after duplicate removal,2237
+Columns after feature check,39
